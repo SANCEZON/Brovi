@@ -1,0 +1,13 @@
+.env
+.env.local
+node_modules/
+.netlify/
+*.dump
+.env.*
+!.env.example
+*.zip
+*.log
+supabase/.temp/
+supabase/.branches/
+.DS_Store
+Thumbs.db

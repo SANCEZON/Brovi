@@ -1,0 +1,1 @@
+{"name":"kseny-browss","private":true,"version":"1.0.0","type":"module","engines":{"node":">=22"},"scripts":{"dev":"node --env-file-if-exists=.env server.mjs","start":"node --env-file-if-exists=.env server.mjs","test":"node --test","check":"node --check server.mjs && node --check public/site.js"}}
